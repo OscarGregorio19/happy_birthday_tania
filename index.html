@@ -897,7 +897,7 @@ btn.addEventListener('click', () => {
     spawnBalloons(Math.min(clickCount, 8));
 
     if (clickCount >= 3)  nameSpan.classList.add('rainbow-active');
-    if (clickCount === 5) { btn.classList.add('btn-chaos'); showToast('✨ Modo brillo activado: ¡mueve el mouse!'); }
+    if (clickCount === 5) { btn.classList.add('btn-chaos'); showToast('✨ Modo brillo activado'); }
     if (clickCount === 8) {
         secretMsg.style.display = 'block';
         secretMsg.textContent = window._CFG_SECRET || '🎁 ¡Secreto desbloqueado! Ya ganaste el juego Y encontraste esto. ¡Que tengas el mejor cumpleaños de tu vida! 🎉';
