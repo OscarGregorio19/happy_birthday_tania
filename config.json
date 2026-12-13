@@ -1,0 +1,117 @@
+{
+  "name": "Tania Lucia",
+  "avatar_url": "images/tania.png",
+  "badge": "🎉 ¡Jefa del cumple!",
+  "subtitle": "¡Lo desbloqueaste! 🎉 Celebramos otro año increíble de tu camino: te deseamos un día tan brillante como el código que escribes y tan emocionante como una ciudad perfecta en Anno.",
+  "interests": [
+    { "icon": "terminal",       "label": "Desarrolladora de código abierto" },
+    { "icon": "sports_esports", "label": "Anno y Fortnite" },
+    { "icon": "location_on",    "label": "Austria 🇦🇹" }
+  ],
+  "stats": [
+    { "value": "∞",  "label": "Líneas de código", "color": "primary"   },
+    { "value": "1",  "label": "Chrissy",           "color": "secondary" },
+    { "value": "🏆", "label": "Nivel de leyenda",  "color": "tertiary"  }
+  ],
+  "secret_message": "🎁 ¡Secreto desbloqueado! Ya ganaste el juego Y encontraste esto. Chrissy es imparable. ¡Que tengas el mejor cumpleaños de tu vida! 🎉",
+  "footer": "Hecho con amor para Tomato6966",
+
+  "toast_messages": [
+    "🎂 ¡Salud, {name}!",
+    "🥂 ¡Salud doble!",
+    "🎉 ¡Vas con todo!",
+    "💜 Bueno, ya entendimos: te encanta el botón.",
+    "🚀 CELEBRACIÓN MÁXIMA ACTIVADA",
+    "🌈 {name}.exe entró en MODO FIESTA",
+    "🎊 Desplegando birthday_vibes.tar.gz...",
+    "🧨 Todo está bien. Todo está perfecto.",
+    "👾 Rompiste el botón de fiesta. Felicidades.",
+    "🤖 ERROR 420: demasiados brindis. Reiniciando...",
+    "📦 npm install good-vibes — ████ 100%",
+    "🐛 Bug encontrado: no puedes dejar de hacer clic. Es una característica, no un bug.",
+    "💡 Dato curioso: las ciudades de Anno 1800 no se construyen solas. Esta fiesta tampoco.",
+    "🎮 Logro desbloqueado: celebración sin parar",
+    "🦆 ¡Un pato de goma salvaje apareció! Depura luego.",
+    "☕ Nada de descansos. Más clics.",
+    "🏗️ Estado de construcción de la ciudad: IMPECABLE. Como siempre.",
+    "🇦🇹 Ingeniería austríaca en su máximo esplendor.",
+    "⭐ Este botón merece una estrella en GitHub.",
+    "🎵 *que empiecen las buenas canciones*",
+    "🔥 Despliegue en caliente en camino... directo a tu corazón.",
+    "🌍 Publicación de agradecimiento a {name} viralizándose en 3... 2... 1...",
+    "💾 Guardando los mejores recuerdos... ████████░░ 80%",
+    "🎯 Caíste en el clickbait. Por amor.",
+    "🎁 El verdadero regalo fueron los clics que hicimos en el camino.",
+    "🛡️ Nada de bugs en tu cumpleaños. Es una orden.",
+    "🚢 git push --force birthday",
+    "📋 TODO: que tengas un día increíble. Estado: ✅ Listo.",
+    "🎤 ¡Suelta el código y a celebrar!",
+    "💻 Ctrl+Z no puede deshacer lo increíble que eres.",
+    "⚡ {name}.velocidad = Infinito",
+    "🌊 Recorriendo las rutas comerciales de Anno en tu cumpleaños.",
+    "🏆 TypeScript le daría a este botón el tipo perfecto.",
+    "🎲 Semilla RNG: mejor_cumpleaños_de_la_vida",
+    "🧠 Cerebro grande. Corazón grande. Cumpleaños grande.",
+    "🔮 El futuro es brillante, y está lleno de confeti.",
+    "🚁 Feliz cumpleaños desde 30.000 pies de diversión.",
+    "🌺 Misión secundaria completada: ser absolutamente increíble.",
+    "🥳 Este nivel de celebración no tiene precedentes.",
+    "🎸 Tú sigue rockeando, {name}."
+  ],
+
+  "chaos_labels": [
+    "🎉 ¡FIESTA!",
+    "🥳 ¡WOOO!",
+    "💜 ¡{name}!",
+    "🚀 ¡VAMOS, VAMOS, VAMOS!",
+    "🎊 ¡SÍ!",
+    "🔥 ¡VAMOS!"
+  ],
+
+  "profile_messages": [
+    "👋 ¡Oye, esa es {name}!",
+    "😄 ¡Jeje, deja de tocarme!",
+    "🙈 Bueno, bueno, ya te vi.",
+    "🎩 ¿Sabías que {name} es increíble?",
+    "💻 ¡Creando cosas increíbles de código abierto ahora mismo!",
+    "🎮 O tal vez en una partida de Fortnite ahora mismo...",
+    "🏙️ Construyendo la ruta comercial perfecta de Anno.",
+    "🇦🇹 ¡Grüß Gott desde Austria!",
+    "🌟 Una de las pocas desarrolladoras que de verdad son geniales.",
+    "🥳 ¡¡¡FELIZ CUMPLEAÑOS {name}!!!",
+    "💜 Bueno, ya puedes parar. O no. Soy una foto."
+  ],
+
+  "game": {
+    "clicks_needed": 30,
+    "title": "Oye...\n{name}. 👀",
+    "subtitle": "Alguien te dejó algo.\nPero primero tienes que ganártelo. 😈",
+    "win_title": "¡LO LOGRASTE! 🎉",
+    "win_subtitle": "Desbloqueando tu sorpresa...",
+    "milestones": {
+      "1":  "👀 Con curiosidad...",
+      "3":  "🔓 Sigue así...",
+      "5":  "Nada mal. Sigue tocando.",
+      "8":  "💪 Bueno, en serio lo estás haciendo.",
+      "10": "1/3 listo. Algo se está moviendo... 🌀",
+      "13": "👀 Ya casi llegas a la mitad...",
+      "15": "🔥 ¡Ya vas a la mitad! ¡No te detengas!",
+      "18": "⚡ Lo sientes, ¿verdad?",
+      "20": "¡2/3 listo! ¡MUY CERCA! 🚀",
+      "23": "👀 Ya está ahí mismo...",
+      "25": "🌟 YA CASI... ¡solo faltan 5!",
+      "27": "💥 3... 2...",
+      "28": "💥 2...",
+      "29": "💥 ¡¡¡SOLO FALTA 1!!!"
+    },
+    "button_labels": {
+      "0":  "TOCA PARA DESBLOQUEAR",
+      "5":  "SIGUE ASÍ...",
+      "10": "¡TÚ PUEDES!",
+      "15": "¡YA CASI!",
+      "20": "¡MUY CERCA!!",
+      "25": "¡QUEDAN POCOS!",
+      "28": "¡YA CASI!!!!"
+    }
+  }
+}
